@@ -11,3 +11,5 @@ pacing configuration you can restore the old dates.
 
 This has the effect that, during the time the dates are changed, students can't enroll in the course.
 It might also have other consequences, but we're not sure about exactly what.
+
+Note that Honor code certificates can't be created in Hawthorn version [due to this commit](https://github.com/edx/edx-platform/commit/25130ae3c8333e5353ab88860c76619ebb9098f9). In Ironwood this behavior is controlled by the `DISABLE_HONOR_CERTIFICATES` feature flag.
