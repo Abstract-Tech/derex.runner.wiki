@@ -1,0 +1,1 @@
+This wiki is home to notes regarding installing and operating edX that don't fit elsewhere.
